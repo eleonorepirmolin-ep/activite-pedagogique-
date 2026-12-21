@@ -44,4 +44,4 @@ Vous trouverez ci-joint une fiche explicative et une fiche de consigne pour les 
 - [Fiche enseignante explicative](activité_thème3/fiche_enseignant_theme3_reduite.docx) en docx. 
 
 - [Fiche de consigne pour les élèves](activité_thème3/fiche_eleve_mot_croise_un_tableau_convertedToPDF.pdf) en format PDF.
-- [Fiche de conisgne pour les élèves]() 
+- [Fiche de conisgne pour les élèves](activité_thème3/fiche_eleve_mot_croise_un_tableau.docx) en docx. 
