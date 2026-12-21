@@ -34,6 +34,6 @@ Le deuxième thème aborde comme sujet Internet, la navigation web et qualité d
 - [Question 11 thème 2 correctif](activité_thème2/question11_retrouver_les_mots-thème2(correctif).png)
 
 
-### Thème 3 
+### Thème 3 \color{green}
 
 Le troisième thème porte sur les données numériques, les logiciels et la création de contenus. 
