@@ -30,4 +30,5 @@ Le deuxième thème aborde comme sujet Internet, la navigation web et qualité d
 
 - [Questions thème 2](activité_thème1/question_triviale_pursuite_thème1_) sous forme modifiable, à télécharger.
 - [Questions thème 2 ](activité_thème2/Question_trivial_pursuite_thème2(avec_correctif).drawio.PDF.pdf) en format PDF avec le correctif. 
-- [Question 11 thème 2]()
+- [Question 11 thème 2](activité_thème2/question11_retrouver_les_mots-thème2.PDF.pdf)
+- [Question 11 thème 2 correctif]()
