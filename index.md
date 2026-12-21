@@ -31,6 +31,7 @@ Vous trouverez ci-joint le jeu de carte à découper ainsi que sont correctif.
 
 Le deuxième thème aborde comme sujet Internet, la navigation web et qualité de l'information.  
 
-[questions thème 2](activité_thème1/question_triviale_pursuite_thème1_) sous forme modifiable, à télécharger.
+- [questions thème 2](activité_thème1/question_triviale_pursuite_thème1_) sous forme modifiable, à télécharger.
 
-[questions thème 2 PDF](activité_thème2/Question_trivial_pursuite_thème2(avec-correctif).drawio.pdf)
+- [questions thème 2 ](activité_thème2/Question_trivial_pursuite_thème2(avec_correctif).drawio.PDF.pdf) en format PDF avec le correctif. 
+
