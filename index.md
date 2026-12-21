@@ -41,3 +41,4 @@ Pour ce thème, je suis sortie du contexte du triviale pursuite pour créer une 
 Vous trouverez ci-joint une fiche explicative et une fiche de consigne pour les élèves. 
 
 - [Fiche enseignant explicative](activité_thème3/fiche_enseignant_theme3_reduite_convertedToPDF.pdf) en format PDF.
+- [Fiche enseignante explicative](activité_thème3/fiche_enseignant_theme3_reduite.docx) en docx. 
