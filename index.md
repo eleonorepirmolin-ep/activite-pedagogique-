@@ -52,4 +52,5 @@ Vous trouverez ci-joint une fiche explicative et une fiche de consigne pour les 
 Dans le quatrième thème nous allons parler de la sécurité numérique, des données personnelles et de la navigation sécurisée. 
 Dans la continuité de l'activité 1 et 2.
 
-- [Question thème 4]() en format PDF. 
+- [Question thème 4](activité_thème4/Question_trivial_pursuite_thème4.drawio.PDF.pdf) en format PDF. 
+- [Question thème 4 correction]() en format PDF. 
