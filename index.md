@@ -34,6 +34,10 @@ Le deuxième thème aborde comme sujet Internet, la navigation web et qualité d
 - [Question 11 thème 2 correctif](activité_thème2/question11_retrouver_les_mots-thème2(correctif).png)
 
 
-### Thème 3 \color{green}
+### Thème 3
 
 Le troisième thème porte sur les données numériques, les logiciels et la création de contenus. 
+Pour ce thème, je suis sortie du contexte du triviale pursuite pour créer une activité basée sur des mots croiser. 
+Vous trouverez ci-joint une fiche explicative et une fiche de consigne pour les élèves. 
+
+- [Fiche enseignant explicative]()
