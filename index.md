@@ -40,4 +40,4 @@ Le troisième thème porte sur les données numériques, les logiciels et la cr�
 Pour ce thème, je suis sortie du contexte du triviale pursuite pour créer une activité basée sur des mots croiser. 
 Vous trouverez ci-joint une fiche explicative et une fiche de consigne pour les élèves. 
 
-- [Fiche enseignant explicative]()
+- [Fiche enseignant explicative](activité_thème3/fiche_enseignant_theme3_reduite_convertedToPDF.pdf) en format PDF.
