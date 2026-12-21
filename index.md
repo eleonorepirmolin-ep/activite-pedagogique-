@@ -8,7 +8,7 @@ Ce jeu est diviser en 5 grande quatégorie:  1) Culture informatique, ordinateur
 
 ## Contenu 
 
-1. un plateau de jeu - ([trivial_pursuite__.pdf](trivial_pursuite__(plateau)/trivial_pursuite__.pdf)) et le fichier tex ([trivial_pursuite.tex](trivial_pursuite__(plateau)/main.tex)).
+1. un plateau de jeu - ([trivial_pursuite_plateau_.pdf](trivial_pursuite__(plateau)/trivial_pursuite__.pdf)) et le fichier tex ([trivial_pursuite_plateau_.tex](trivial_pursuite__(plateau)/main.tex)).
 2. 5 jeux de cartes (1/thème)
 3. 6 jetons en forme d'ordinateur
 4. 6 X 5 "puces informatique" ( si il n'est pas dans votre capacité, un simple fromage comme dans le trivial pursuite orginal)
@@ -30,8 +30,8 @@ Le deuxième thème aborde comme sujet Internet, la navigation web et qualité d
 
 - [Questions thème 2](activité_thème1/question_triviale_pursuite_thème1_) sous forme modifiable, à télécharger.
 - [Questions thème 2 ](activité_thème2/Question_trivial_pursuite_thème2(avec_correctif).drawio.PDF.pdf) en format PDF avec le correctif. 
-- [Question 11 thème 2](activité_thème2/question11_retrouver_les_mots-thème2.PDF.pdf)
-- [Question 11 thème 2 correctif](activité_thème2/question11_retrouver_les_mots-thème2(correctif).png)
+- [Question 11 thème 2](activité_thème2/question11_retrouver_les_mots-thème2.PDF.pdf).
+- [Question 11 thème 2 correctif](activité_thème2/question11_retrouver_les_mots-thème2(correctif).png).
 
 
 ### Thème 3
@@ -45,3 +45,11 @@ Vous trouverez ci-joint une fiche explicative et une fiche de consigne pour les 
 
 - [Fiche de consigne pour les élèves](activité_thème3/fiche_eleve_mot_croise_un_tableau_convertedToPDF.pdf) en format PDF.
 - [Fiche de conisgne pour les élèves](activité_thème3/fiche_eleve_mot_croise_un_tableau.docx) en docx. 
+
+
+### Thème 4 
+
+Dans le quatrième thème nous allons parler de la sécurité numérique, des données personnelles et de la navigation sécurisée. 
+Dans la continuité de l'activité 1 et 2.
+
+- [Question thème 4]() en format PDF. 
