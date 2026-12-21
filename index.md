@@ -53,4 +53,6 @@ Dans le quatrième thème nous allons parler de la sécurité numérique, des do
 Dans la continuité de l'activité 1 et 2.
 
 - [Question thème 4](activité_thème4/Question_trivial_pursuite_thème4.drawio.PDF.pdf) en format PDF. 
-- [Question thème 4 correction]() en format PDF. 
+- [Question thème 4 correction](activité_thème4/Question_trivial_pursuite_thème4(correctif).drawio.PDF.pdf) en format PDF.
+- [Question thème 4 ]() sous forme modifiable et téléchargable. 
+- [Question thème 4 correctif]() sous forme modifiable et téléchargable. 
