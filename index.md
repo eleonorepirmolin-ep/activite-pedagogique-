@@ -62,7 +62,7 @@ Dans la continuité de l'activité 1 et 2.
 
 Pour le cinquième et dernier thème les Objets connectés, le bien-être numérique et l'intelligence artificielle sont requise.
 
-- [Questions thème 5]() en format PDF. 
+- [Questions thème 5](activité_thème5/Question_trivial_pursuite_thème5(corretion).drawio.PDF.pdf) en format PDF. 
 - [Questions thème 5]() sous forme modifiable.
 - [Question 3 du thème 5]()
 - [Question 3 du thème 5 correction]() 
