@@ -54,7 +54,7 @@ Dans la continuité de l'activité 1 et 2.
 
 - [Questions thème 4](activité_thème4/Question_trivial_pursuite_thème4.drawio.PDF.pdf) en format PDF. 
 - [Questions thème 4 correction](activité_thème4/Question_trivial_pursuite_thème4(correctif).drawio.PDF.pdf) en format PDF.
-- [Questions thème 4 ]() sous forme modifiable et téléchargable. 
+- [Questions thème 4 ](activité_thème4/Question_trivial_pursuite_thème4.drawio.drawio) sous forme modifiable et téléchargable. 
 - [Questions thème 4 correctif]() sous forme modifiable et téléchargable. 
 
 
