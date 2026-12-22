@@ -20,7 +20,7 @@ Pour le premier thèmes la culture informatique, ordinateur et connaissance de l
 Vous trouverez ci-joint le jeu de carte à découper ainsi que sont correctif.
  
 - [Questions thème 1](activité_thème1/question_triviale_pursuite_thème1.drawio.PDF.pdf) en format PDF.
-- [Correctif de question thèmes 1](activité_thème1/Question_triviale_pursuite_thème1(correctif).drawio.PDF.pdf) en format PDF. 
+- [Correctif de questions thèmes 1](activité_thème1/Question_triviale_pursuite_thème1(correctif).drawio.PDF.pdf) en format PDF. 
 - [Questions thème 1](activité_thème1/Question_triviale_pursuite_thème1.drawio.drawio) sous forme modifiable, à télécharger.  
 
 
@@ -43,8 +43,8 @@ Vous trouverez ci-joint une fiche explicative et une fiche de consigne pour les 
 - [Fiche enseignant explicative](activité_thème3/fiche_enseignant_theme3_reduite_convertedToPDF.pdf) en format PDF.
 - [Fiche enseignante explicative](activité_thème3/fiche_enseignant_theme3_reduite.docx) en docx. 
 
-- [Fiche de consigne pour les élèves](activité_thème3/fiche_eleve_mot_croise_un_tableau_convertedToPDF.pdf) en format PDF.
-- [Fiche de conisgne pour les élèves](activité_thème3/fiche_eleve_mot_croise_un_tableau.docx) en docx. 
+- [Fiche de consignes pour les élèves](activité_thème3/fiche_eleve_mot_croise_un_tableau_convertedToPDF.pdf) en format PDF.
+- [Fiche de conisgnes pour les élèves](activité_thème3/fiche_eleve_mot_croise_un_tableau.docx) en docx. 
 
 
 ### Thème 4 
@@ -52,7 +52,17 @@ Vous trouverez ci-joint une fiche explicative et une fiche de consigne pour les 
 Dans le quatrième thème nous allons parler de la sécurité numérique, des données personnelles et de la navigation sécurisée. 
 Dans la continuité de l'activité 1 et 2.
 
-- [Question thème 4](activité_thème4/Question_trivial_pursuite_thème4.drawio.PDF.pdf) en format PDF. 
-- [Question thème 4 correction](activité_thème4/Question_trivial_pursuite_thème4(correctif).drawio.PDF.pdf) en format PDF.
-- [Question thème 4 ]() sous forme modifiable et téléchargable. 
-- [Question thème 4 correctif]() sous forme modifiable et téléchargable. 
+- [Questions thème 4](activité_thème4/Question_trivial_pursuite_thème4.drawio.PDF.pdf) en format PDF. 
+- [Questions thème 4 correction](activité_thème4/Question_trivial_pursuite_thème4(correctif).drawio.PDF.pdf) en format PDF.
+- [Questions thème 4 ]() sous forme modifiable et téléchargable. 
+- [Questions thème 4 correctif]() sous forme modifiable et téléchargable. 
+
+
+### Thème 5 
+
+Pour le cinquième et dernier thème les Objets connectés, le bien-être numérique et l'intelligence artificielle sont requise.
+
+- [Questions thème 5]() en format PDF. 
+- [Questions thème 5]() sous forme modifiable.
+- [Question 3 du thème 5]()
+- [Question 3 du thème 5 correction]() 
